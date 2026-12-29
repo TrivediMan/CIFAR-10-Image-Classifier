@@ -3,7 +3,7 @@ keras
 h5py
 scikit-learn
 scipy
-numpy
+numpy<2.6
 pandas
 matplotlib
 jinja2
